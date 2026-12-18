@@ -22,6 +22,6 @@ python main.py
 
 | Nama | NIM | Tugas |
 | :--- | :--- | :--- |
-| Desembriagi B. Kaya | 25083000011 | Tahap 1 dan 2 |
-| Joseph Karol Mayabubun | 25083000021 | Tahap 3 |
-| Sirilus Osorio Umbu Duka | 25083000063 | Tahap 4 |
+| Desembriagi B. Kaya | 25083000011 | Tahap 1 dan 2 3 4 |
+| Joseph Karol Mayabubun | 25083000021 | Membantu Tahap 3 |
+| Sirilus Osorio Umbu Duka | 25083000063 | Membantu Tahap 4 |
